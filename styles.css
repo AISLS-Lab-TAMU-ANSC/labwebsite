@@ -1511,3 +1511,47 @@ footer {
         padding: 0 15px;
     }
 }
+
+/* Clickable live-dashboard cards on the Research page */
+a.research-item--link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.research-item--link:focus-visible {
+    outline: 3px solid var(--aggie-maroon);
+    outline-offset: 4px;
+}
+
+.research-item--link .research-image {
+    position: relative;
+}
+
+.live-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--aggie-maroon);
+    color: var(--aggie-white);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+}
+
+.open-dashboard {
+    display: inline-block;
+    margin-top: 1rem;
+    font-weight: 600;
+    color: var(--aggie-maroon);
+}
+
+a.research-item--link:hover .open-dashboard,
+a.research-item--link:focus-visible .open-dashboard {
+    text-decoration: underline;
+}
