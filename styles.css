@@ -1729,3 +1729,71 @@ a.research-item--link:focus-visible .open-dashboard {
         padding: 1rem;
     }
 }
+
+.aisfs-results {
+    list-style: none;
+    margin: 0.75rem 0;
+    padding: 0.75rem 1rem;
+    background: #fbf6e9;
+    border-left: 4px solid #c9a227;
+    border-radius: 6px;
+}
+
+.aisfs-results li {
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.aisfs-results li + li {
+    margin-top: 0.35rem;
+}
+
+.aisfs-result-label {
+    display: inline-block;
+    min-width: 5.5rem;
+    color: var(--aggie-maroon);
+    font-weight: 700;
+}
+
+.aisfs-card-body .aisfs-post-links {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.aisfs-post-links a,
+.aisfs-events .section-intro a {
+    color: var(--aggie-maroon);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.aisfs-post-links a:hover,
+.aisfs-events .section-intro a:hover {
+    text-decoration: underline;
+}
+
+.aisfs-sessions + .aisfs-post-links {
+    margin-top: 1rem;
+}
+
+.aisfs-about p + p {
+    margin-top: 0.9rem;
+}
+
+.aisfs-about a:not(.btn) {
+    color: var(--aggie-maroon);
+    font-weight: 600;
+}
+
+.btn.aisfs-btn {
+    background-color: var(--aggie-maroon);
+    color: var(--aggie-white);
+    border-color: var(--aggie-maroon);
+}
+
+.btn.aisfs-btn:hover,
+.btn.aisfs-btn:focus-visible {
+    background-color: var(--aggie-white);
+    color: var(--aggie-maroon);
+    border-color: var(--aggie-maroon);
+}
