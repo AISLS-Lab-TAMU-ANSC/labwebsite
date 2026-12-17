@@ -1797,3 +1797,22 @@ a.research-item--link:focus-visible .open-dashboard {
     color: var(--aggie-maroon);
     border-color: var(--aggie-maroon);
 }
+
+.aisfs-join-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.btn.aisfs-btn--outline {
+    background-color: var(--aggie-white);
+    color: var(--aggie-maroon);
+}
+
+.btn.aisfs-btn--outline:hover,
+.btn.aisfs-btn--outline:focus-visible {
+    background-color: var(--aggie-maroon);
+    color: var(--aggie-white);
+}
